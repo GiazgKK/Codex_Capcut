@@ -1,0 +1,117 @@
+[
+  {
+    "from": 8,
+    "duration": 45,
+    "text": "Bạn cần hiển thị sắc nét"
+  },
+  {
+    "from": 51,
+    "duration": 32,
+    "text": "mà vẫn tiết kiệm điện?"
+  },
+  {
+    "from": 82,
+    "duration": 49,
+    "text": "Đây là E-Paper 4.2 inch,"
+  },
+  {
+    "from": 129,
+    "duration": 48,
+    "text": "400 × 300 pixel."
+  },
+  {
+    "from": 178,
+    "duration": 39,
+    "text": "Ba màu đen, trắng và đỏ."
+  },
+  {
+    "from": 248,
+    "duration": 31,
+    "text": "Giao tiếp SPI"
+  },
+  {
+    "from": 278,
+    "duration": 41,
+    "text": "qua mạch điều khiển tương thích."
+  },
+  {
+    "from": 318,
+    "duration": 64,
+    "text": "CS chọn chip; SCK tạo nhịp;"
+  },
+  {
+    "from": 380,
+    "duration": 31,
+    "text": "MOSI truyền dữ liệu."
+  },
+  {
+    "from": 412,
+    "duration": 56,
+    "text": "DC phân biệt lệnh với dữ liệu;"
+  },
+  {
+    "from": 467,
+    "duration": 42,
+    "text": "BUSY báo trạng thái cập nhật."
+  },
+  {
+    "from": 548,
+    "duration": 30,
+    "text": "Không cần đèn nền,"
+  },
+  {
+    "from": 576,
+    "duration": 46,
+    "text": "màn hình dùng ánh sáng phản xạ."
+  },
+  {
+    "from": 625,
+    "duration": 43,
+    "text": "Sau khi cập nhật hoàn tất,"
+  },
+  {
+    "from": 671,
+    "duration": 52,
+    "text": "hình ảnh vẫn giữ nguyên khi ngắt nguồn."
+  },
+  {
+    "from": 726,
+    "duration": 54,
+    "text": "Công nghệ mực điện di tiết kiệm năng lượng"
+  },
+  {
+    "from": 778,
+    "duration": 40,
+    "text": "khi nội dung ít thay đổi."
+  },
+  {
+    "from": 848,
+    "duration": 30,
+    "text": "Từ bảng giá điện tử"
+  },
+  {
+    "from": 876,
+    "duration": 65,
+    "text": "đến thông tin IoT và các dự án nhúng."
+  },
+  {
+    "from": 949,
+    "duration": 38,
+    "text": "E-Paper 4.2 inch,"
+  },
+  {
+    "from": 985,
+    "duration": 46,
+    "text": "giải pháp hiển thị gọn gàng,"
+  },
+  {
+    "from": 1039,
+    "duration": 26,
+    "text": "tiết kiệm năng lượng."
+  },
+  {
+    "from": 1065,
+    "duration": 42,
+    "text": "Liên hệ ngay để được tư vấn!"
+  }
+]

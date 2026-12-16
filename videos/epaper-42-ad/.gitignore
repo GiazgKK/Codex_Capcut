@@ -1,0 +1,13 @@
+node_modules/
+.venv/
+.cache/
+build/
+out/
+public/audio/*.wav
+!public/audio/voice.wav
+!public/audio/signals.wav
+!public/audio/music.wav
+public/audio/*.mp3
+public/audio/*-boundaries.json
+public/audio/provider-*.json
+public/audio/voice-concat.txt

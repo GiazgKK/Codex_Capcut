@@ -1,0 +1,38 @@
+[
+  {
+    "scene": 0,
+    "provider": "CapCut",
+    "voice": "Anh Dũng / BV560_streaming",
+    "durationSeconds": 6.168,
+    "playbackRate": 0.86,
+    "alignmentCoverage": 0.96875,
+    "text": "Bạn cần hiển thị sắc nét mà vẫn tiết kiệm điện? Đây là E-Paper 4.2 inch, 400 × 300 pixel. Ba màu đen, trắng và đỏ."
+  },
+  {
+    "scene": 1,
+    "provider": "CapCut",
+    "voice": "Anh Dũng / BV560_streaming",
+    "durationSeconds": 7.68,
+    "playbackRate": 0.86,
+    "alignmentCoverage": 0.95,
+    "text": "Giao tiếp SPI qua mạch điều khiển tương thích. CS chọn chip; SCK tạo nhịp; MOSI truyền dữ liệu. DC phân biệt lệnh với dữ liệu; BUSY báo trạng thái cập nhật."
+  },
+  {
+    "scene": 2,
+    "provider": "CapCut",
+    "voice": "Anh Dũng / BV560_streaming",
+    "durationSeconds": 7.92,
+    "playbackRate": 0.86,
+    "alignmentCoverage": 1.0,
+    "text": "Không cần đèn nền, màn hình dùng ánh sáng phản xạ. Sau khi cập nhật hoàn tất, hình ảnh vẫn giữ nguyên khi ngắt nguồn. Công nghệ mực điện di tiết kiệm năng lượng khi nội dung ít thay đổi."
+  },
+  {
+    "scene": 3,
+    "provider": "CapCut",
+    "voice": "Anh Dũng / BV560_streaming",
+    "durationSeconds": 7.608,
+    "playbackRate": 0.86,
+    "alignmentCoverage": 0.95,
+    "text": "Từ bảng giá điện tử đến thông tin IoT và các dự án nhúng. E-Paper 4.2 inch, giải pháp hiển thị gọn gàng, tiết kiệm năng lượng. Liên hệ ngay để được tư vấn!"
+  }
+]

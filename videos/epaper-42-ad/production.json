@@ -1,0 +1,22 @@
+{
+  "name": "E-Paper 4.2 inch — Hiển thị thông minh",
+  "format": {"width": 1080, "height": 1920, "fps": 30, "durationSeconds": 38},
+  "mode": "Custom technical showcase following the user's detailed four-part storyboard",
+  "product": {"sizeInches": 4.2, "resolution": [400, 300], "colors": ["black", "white", "red"], "backlight": false},
+  "assets": {
+    "display": "public/images/display.png",
+    "spiBoard": "public/images/spi-board.png",
+    "background": "public/images/lab-background.png",
+    "sourceOfTruth": "Two images supplied in the current conversation. The existing parent image.png depicts a different 2.6-inch product and MUST NOT be used."
+  },
+  "narration": {"language": "vi-VN", "voice": "CapCut Anh Dũng / BV560_streaming", "adaptation": "Condensed Vietnamese narration to fit 38 seconds. Spoken technical terms use phonetic spellings; visible captions use correct SPI channel names and product spelling. Pitch-preserving local playback at 0.86x provides a calmer delivery."},
+  "scenes": [
+    {"start": 0, "end": 8, "name": "Hook and product", "visual": "Dark engineering bench; controlled photographic push-in and edge light; original photo preserved; specification labels introduced in sequence."},
+    {"start": 8, "end": 18, "name": "SPI communication", "visual": "Original FPC and interface-board photos; separate schematic overlay; command transfer followed by data transfer; CS low surrounds clock bursts; MOSI stable at sampled edges; DC changes only between transactions; BUSY shown as an update interval without asserting unknown polarity or actual timing."},
+    {"start": 18, "end": 28, "name": "Image retention", "visual": "Gentle photo perspective change, reflected illumination, power disconnected only after update completes; source image remains identical. No actual refresh-speed claim."},
+    {"start": 28, "end": 38, "name": "Applications and contact", "visual": "Three illustrative application contexts using the same source module; final clear hero shot with no invented logo or contact details."}
+  ],
+  "restrictions": ["No invented physical ports, buttons, pins or components on the source product", "No backlight, hologram, live-video playback or instantaneous refresh", "No unverified voltage, current, refresh rate, command code, BUSY polarity, or connector pin mapping", "Use only the user's confirmed product specifications", "Keep subtitles within phone-safe margins and outside the main product"],
+  "music": {"source": "Original procedural electronic ambient score", "bpm": 90, "mix": "Restrained synth bass and sparse signal sounds beneath narration"},
+  "limitations": ["Reference photographs are low resolution; 1080x1920 delivery does not create missing optical detail.", "Single reference views permit modest 2.5D camera motion; unseen physical geometry must not be fabricated.", "Synthetic Vietnamese male narration requires listening review; naturalness cannot be guaranteed by the voice name alone."]
+}

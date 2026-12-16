@@ -1,0 +1,20 @@
+{
+  "name": "epaper-42-vietnamese-ad",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "bundle": "remotion bundle src/index.ts --out-dir=build",
+    "render": "remotion render build Epaper42 out/epaper-42-vi-1080x1920.mp4 --codec=h264 --crf=17 --concurrency=2",
+    "render:clean": "remotion render build Epaper42 out/epaper-42-vi-no-bgm.mp4 --props=props-no-bgm.json --codec=h264 --crf=17 --concurrency=2",
+    "check": "node scripts/check-inputs.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "@remotion/bundler": "4.0.484",
+    "@remotion/renderer": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  }
+}
