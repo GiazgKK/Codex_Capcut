@@ -1,0 +1,11 @@
+node_modules/
+build/
+out/
+.qa-deps/
+public/sound/
+voice/*
+!voice/[0-9].mp3
+!voice/1[0-9].mp3
+marker.mp3
+*.zip
+.parity/

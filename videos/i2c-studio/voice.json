@@ -1,0 +1,317 @@
+[
+  [
+    [
+      20,
+      "Kỹ Sư Lỏ đây!",
+      "Kỹ Sư Lỏ đây!"
+    ],
+    [
+      980,
+      "Đố bạn, chíp đọc dữ liệu ở cạnh lên, hay ở giữa xung?",
+      "Đố bạn, chip đọc dữ liệu ở cạnh lên, hay ở giữa xung?"
+    ],
+    [
+      4385,
+      "Cùng soi thử nhé!",
+      "Cùng soi thử nhé!"
+    ]
+  ],
+  [
+    [
+      20,
+      "Giao thức ai hai xê giúp các chíp trò chuyện qua hai dây tín hiệu.",
+      "Giao thức I²C giúp các chip trò chuyện qua hai dây tín hiệu."
+    ],
+    [
+      3120,
+      "Bộ điều khiển tạo nhịp trên dây phía trên.",
+      "Bộ điều khiển tạo nhịp trên dây phía trên."
+    ],
+    [
+      5235,
+      "Dây phía dưới mang dữ liệu.",
+      "Dây phía dưới mang dữ liệu."
+    ]
+  ],
+  [
+    [
+      15,
+      "Mỗi chíp chỉ kéo dây xuống thấp, hoặc nhả ra.",
+      "Mỗi chip chỉ kéo dây xuống thấp, hoặc nhả ra."
+    ],
+    [
+      2510,
+      "Khi tất cả cùng nhả, điện trở kéo dây lên cao.",
+      "Khi tất cả cùng nhả, điện trở kéo dây lên cao."
+    ],
+    [
+      5355,
+      "Lúc rảnh, cả hai dây đều ở mức một.",
+      "Lúc rảnh, cả hai dây đều ở mức một."
+    ]
+  ],
+  [
+    [
+      20,
+      "Nhìn đường trên nhé. Nhịp vẫn đang cao.",
+      "Nhìn đường trên nhé. Nhịp vẫn đang cao."
+    ],
+    [
+      2315,
+      "Đường dữ liệu tụt xuống. Đây là tín hiệu bắt đầu.",
+      "Đường dữ liệu tụt xuống. Đây là tín hiệu bắt đầu."
+    ]
+  ],
+  [
+    [
+      20,
+      "Để đọc từng bít, tìm cạnh lên của đường nhịp.",
+      "Để đọc từng bit, tìm cạnh lên của đường nhịp."
+    ],
+    [
+      2445,
+      "Dóng xuống dây dữ liệu. Cao là một.",
+      "Dóng xuống dây dữ liệu. Cao là một."
+    ],
+    [
+      4575,
+      "Cạnh lên tiếp theo, dây đang thấp. Ta đọc số không.",
+      "Cạnh lên tiếp theo, dây đang thấp. Ta đọc số không."
+    ],
+    [
+      7665,
+      "Đến cạnh thứ ba, lại là một.",
+      "Đến cạnh thứ ba, lại là một."
+    ]
+  ],
+  [
+    [
+      20,
+      "Vạch vàng đánh dấu cạnh lên.",
+      "Vạch vàng đánh dấu cạnh lên."
+    ],
+    [
+      1570,
+      "Còn vùng tô màu là lúc nhịp cao. Suốt khoảng này, dữ liệu phải ổn định.",
+      "Còn vùng tô màu là lúc nhịp cao. Suốt khoảng này, dữ liệu phải ổn định."
+    ]
+  ],
+  [
+    [
+      20,
+      "Năm xung tiếp theo đều cho số không.",
+      "Năm xung tiếp theo đều cho số không."
+    ],
+    [
+      1890,
+      "Ghép lại, ta có tám bít.",
+      "Ghép lại, ta có tám bit."
+    ],
+    [
+      3690,
+      "Bảy bít đầu chọn chíp. Bít cuối bằng không để ghi, bằng một để đọc.",
+      "Bảy bit đầu chọn chip. Bit cuối bằng không để ghi, bằng một để đọc."
+    ]
+  ],
+  [
+    [
+      20,
+      "Đến xung thứ chín, bên gửi nhả dây.",
+      "Đến xung thứ chín, bên gửi nhả dây."
+    ],
+    [
+      2415,
+      "Bên nhận kéo thấp để xác nhận đã nhận được dữ liệu.",
+      "Bên nhận kéo thấp để xác nhận đã nhận được dữ liệu."
+    ],
+    [
+      5010,
+      "Nếu dây vẫn cao, tức là không xác nhận.",
+      "Nếu dây vẫn cao, tức là không xác nhận."
+    ]
+  ],
+  [
+    [
+      20,
+      "Khi nhịp đang cao, cho dây dữ liệu đi lên.",
+      "Khi nhịp đang cao, cho dây dữ liệu đi lên."
+    ],
+    [
+      2630,
+      "Đó là tín hiệu dừng.",
+      "Đó là tín hiệu dừng."
+    ]
+  ],
+  [
+    [
+      20,
+      "Giờ thử với con chíp nhớ ép ram trên màn hình.",
+      "Giờ thử với con chip nhớ FRAM trên màn hình."
+    ],
+    [
+      2490,
+      "Mất điện, dữ liệu vẫn còn.",
+      "Mất điện, dữ liệu vẫn còn."
+    ],
+    [
+      4285,
+      "Xem thử tài liệu nói gì về cạnh lên nhé!",
+      "Xem thử tài liệu nói gì về cạnh lên nhé!"
+    ]
+  ],
+  [
+    [
+      20,
+      "Ở mục chân đồng hồ, hãng ghi rõ chíp nhận dữ liệu tại cạnh lên.",
+      "Ở mục chân đồng hồ, hãng ghi rõ chip nhận dữ liệu tại cạnh lên."
+    ],
+    [
+      3505,
+      "Nối ba chân chọn địa chỉ xuống đất, ta được địa chỉ chíp như hình.",
+      "Nối ba chân chọn địa chỉ xuống đất, ta được địa chỉ chip như hình."
+    ],
+    [
+      7030,
+      "Còn đây là địa chỉ một vị trí bên trong bộ nhớ.",
+      "Còn đây là địa chỉ một vị trí bên trong bộ nhớ."
+    ]
+  ],
+  [
+    [
+      20,
+      "Muốn ghi, dịch địa chỉ chíp sang trái một bít.",
+      "Muốn ghi, dịch địa chỉ chip sang trái một bit."
+    ],
+    [
+      2655,
+      "Thêm số không. Đúng dãy bít mình vừa đọc!",
+      "Thêm số không. Đúng dãy bit mình vừa đọc!"
+    ]
+  ],
+  [
+    [
+      20,
+      "Vị trí trong bộ nhớ cần hai bai địa chỉ.",
+      "Vị trí trong bộ nhớ cần hai byte địa chỉ."
+    ],
+    [
+      2220,
+      "Gửi phần cao trước, một hai.",
+      "Gửi phần cao trước, 0x12."
+    ],
+    [
+      4225,
+      "Rồi phần thấp, ba bốn.",
+      "Rồi phần thấp, 0x34."
+    ]
+  ],
+  [
+    [
+      20,
+      "Tiếp theo mới là dữ liệu cần ghi.",
+      "Tiếp theo mới là dữ liệu cần ghi."
+    ],
+    [
+      1870,
+      "Chíp xác nhận, rồi bộ điều khiển phát tín hiệu dừng.",
+      "Chip xác nhận, rồi bộ điều khiển phát tín hiệu dừng."
+    ],
+    [
+      4680,
+      "Nhớ vị trí này nhé, lát nữa mình sẽ đọc lại.",
+      "Nhớ vị trí này nhé, lát nữa mình sẽ đọc lại."
+    ]
+  ],
+  [
+    [
+      15,
+      "Đọc lại mà sao vẫn có lệnh ghi?",
+      "Đọc lại mà sao vẫn có lệnh ghi?"
+    ],
+    [
+      1930,
+      "Hai bai đi sau chỉ để đặt con trỏ vào đúng vị trí.",
+      "Hai byte đi sau chỉ để đặt con trỏ vào đúng vị trí."
+    ],
+    [
+      4710,
+      "Mình chưa gửi dữ liệu mới, nên giá trị cũ vẫn còn.",
+      "Mình chưa gửi dữ liệu mới, nên giá trị cũ vẫn còn."
+    ]
+  ],
+  [
+    [
+      20,
+      "Phát lại tín hiệu bắt đầu để giữ quyền dùng đường truyền.",
+      "Phát lại tín hiệu bắt đầu để giữ quyền dùng đường truyền."
+    ],
+    [
+      2545,
+      "Vẫn địa chỉ cũ, nhưng bít cuối là một, nghĩa là đọc.",
+      "Vẫn địa chỉ cũ, nhưng bit cuối là một, nghĩa là đọc."
+    ]
+  ],
+  [
+    [
+      20,
+      "Lần này, chính bộ nhớ gửi tám bít dữ liệu về.",
+      "Lần này, chính bộ nhớ gửi tám bit dữ liệu về."
+    ],
+    [
+      2710,
+      "So với lúc ghi, khớp rồi!",
+      "So với lúc ghi, khớp rồi!"
+    ],
+    [
+      4535,
+      "Đọc đủ rồi, bộ điều khiển nhả dây ở xung thứ chín.",
+      "Đọc đủ rồi, bộ điều khiển nhả dây ở xung thứ chín."
+    ],
+    [
+      7555,
+      "Mức cao báo không đọc thêm. Sau đó mới dừng.",
+      "Mức cao báo không đọc thêm. Sau đó mới dừng."
+    ]
+  ],
+  [
+    [
+      20,
+      "Với thư viện của ét tê, cả hai hàm đều nhận địa chỉ chíp đã dịch trái.",
+      "Với thư viện của ST, cả hai hàm đều nhận địa chỉ chip đã dịch trái."
+    ],
+    [
+      3960,
+      "Hàm dùng ngắt báo thành công nghĩa là đã nhận việc.",
+      "Hàm dùng ngắt báo thành công nghĩa là đã nhận việc."
+    ]
+  ],
+  [
+    [
+      15,
+      "Phần cứng truyền từng bít, còn bộ xử lý làm việc khác.",
+      "Phần cứng truyền từng bit, còn bộ xử lý làm việc khác."
+    ],
+    [
+      2880,
+      "Khi có ngắt, trình điều khiển xử lý sự kiện.",
+      "Khi có ngắt, trình điều khiển xử lý sự kiện."
+    ],
+    [
+      5205,
+      "Đọc xong, thư viện gọi hàm báo hoàn tất. Lúc ấy mới dùng dữ liệu nhé!",
+      "Đọc xong, thư viện gọi hàm báo hoàn tất. Lúc ấy mới dùng dữ liệu nhé!"
+    ]
+  ],
+  [
+    [
+      15,
+      "Vậy chíp này nhận ở cạnh lên. Dữ liệu phải ổn định suốt mức cao.",
+      "Vậy chip này nhận ở cạnh lên. Dữ liệu phải ổn định suốt mức cao."
+    ],
+    [
+      3495,
+      "Theo dõi Kỹ Sư Lỏ để cùng học tiếp nhé!",
+      "Theo dõi Kỹ Sư Lỏ để cùng học tiếp nhé!"
+    ]
+  ]
+]
