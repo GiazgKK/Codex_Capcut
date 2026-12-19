@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kỹ Sư Lỏ • Video Embedded"
+  short_description: "Dựng bài giảng Embedded tiếng Việt theo mẫu I²C"
+  default_prompt: "Dùng $embedded-video-vi làm video Kỹ Sư Lỏ về SPI, giải thích dạng sóng rồi minh họa bằng một chip thực tế."
